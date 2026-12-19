@@ -46,11 +46,11 @@ function Navbar() {
         <button
           type="button"
           onClick={() => setMenuOpen(!menuOpen)}
-          className="rounded-sm border border-beige px-3 py-1.5 text-sm font-medium text-forest md:hidden"
+          className="rounded-sm border border-beige px-4 py-1.5 text-sm font-medium text-forest md:hidden"
           aria-expanded={menuOpen}
           aria-label="Toggle navigation menu"
         >
-          {menuOpen ? 'Close' : 'Menu'}
+          {menuOpen ? 'Close' : 'Open'}
         </button>
       </div>
 

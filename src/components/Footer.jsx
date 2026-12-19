@@ -63,13 +63,6 @@ function Footer() {
           </ul>
         </div>
       </div>
-
-      <div className="border-t border-cream/15">
-        <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-2 px-6 py-4 text-xs text-cream/65 sm:flex-row sm:items-center">
-          <p>Built with React, Vite, JavaScript, and Tailwind CSS.</p>
-          <p>No Redux. No Context API. No backend required.</p>
-        </div>
-      </div>
     </footer>
   )
 }
