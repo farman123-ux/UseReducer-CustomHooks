@@ -192,7 +192,6 @@ function CustomHooks() {
 
      
       <section className="border-b border-beige py-12">
-        <p className="font-mono text-xs text-terracotta">02</p>
         <h2 className="mt-1 text-2xl font-bold text-forest">
           Why do we need Custom Hooks?
         </h2>
@@ -206,7 +205,7 @@ function CustomHooks() {
 
         <div className="mt-6 grid gap-6 lg:grid-cols-2">
           <div>
-            <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-terracotta">
+            <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-cotta">
               Without a Custom Hook
             </p>
             <CodeExample code={withoutHookCode} />
@@ -218,17 +217,12 @@ function CustomHooks() {
             <CodeExample code={withHookCode} />
           </div>
         </div>
-        <p className="mt-4 text-xs text-charcoal/75">
-          <strong>Important code:</strong> If you later improve how errors are
-          handled, you only update one file (<code className="font-mono">useFetch.js</code>)
-          instead of editing every component.
-        </p>
+        
       </section>
 
       {/* Topic 3 */}
       <section className="grid gap-8 border-b border-beige py-12 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <p className="font-mono text-xs text-terracotta">03</p>
           <h2 className="mt-1 text-2xl font-bold text-forest">
             Rules of Hooks
           </h2>
@@ -257,18 +251,11 @@ function CustomHooks() {
         </div>
         <div className="lg:col-span-7">
           <CodeExample title="Good vs Bad Hook usage" code={rulesCode} />
-          <p className="mt-3 text-xs text-charcoal/75">
-            <strong>Important code:</strong> Calling{' '}
-            <code className="font-mono">useFetch()</code> inside{' '}
-            <code className="font-mono">if (show)</code> breaks React&apos;s Hook
-            order whenever <code className="font-mono">show</code> changes.
-          </p>
         </div>
       </section>
 
       {/* Topic 4 */}
       <section className="border-b border-beige py-12">
-        <p className="font-mono text-xs text-terracotta">04</p>
         <h2 className="mt-1 text-2xl font-bold text-forest">
           Creating your own Hook
         </h2>
@@ -330,7 +317,6 @@ function CustomHooks() {
       {/* Topic 5 */}
       <section className="grid gap-8 border-b border-beige py-12 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <p className="font-mono text-xs text-terracotta">05</p>
           <h2 className="mt-1 text-2xl font-bold text-forest">
             Reusing logic between components
           </h2>
@@ -349,16 +335,12 @@ function CustomHooks() {
             title="Same Hook, two different components"
             code={reuseExampleCode}
           />
-          <p className="mt-3 text-xs text-charcoal/75">
-            <strong>Important code:</strong> Passing different URLs lets one
-            small hook power completely different API views.
-          </p>
+          
         </div>
       </section>
 
       {/* Topics 6 & 7 */}
       <section className="pt-12">
-        <p className="font-mono text-xs text-terracotta">06 &amp; 07</p>
         <h2 className="mt-1 text-2xl font-bold text-forest">
           Practical Project: Custom useFetch() Hook with Loading &amp; Error Handling
         </h2>

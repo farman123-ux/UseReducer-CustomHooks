@@ -156,9 +156,7 @@ function FetchUsers() {
     <div className="space-y-8 border border-beige bg-sand/40 p-6 md:p-8">
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-beige pb-4">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-widest text-terracotta">
-            Live Demo · Project 1
-          </p>
+          
           <h3 className="mt-1 font-serif text-2xl font-bold text-forest">
             Custom useFetch() Hook
           </h3>
