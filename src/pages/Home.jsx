@@ -51,9 +51,7 @@ function Home() {
       <section className="border-b border-beige">
         <div className="mx-auto grid max-w-6xl gap-12 px-6 py-16 md:grid-cols-12 md:py-24">
           <div className="md:col-span-7">
-            <p className="font-mono text-xs font-semibold uppercase tracking-widest text-terracotta">
-              Beginner-Friendly React Guide
-            </p>
+           
             <h1 className="mt-4 text-4xl font-bold text-forest sm:text-5xl md:text-6xl">
               React Hooks Lab
             </h1>
@@ -116,9 +114,6 @@ function Home() {
 
       <section className="mx-auto max-w-6xl px-6 py-16">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs font-semibold uppercase tracking-widest text-terracotta">
-            What You Will Learn
-          </p>
           <h2 className="mt-2 text-3xl font-bold text-forest">
             Two focused tracks, zero unnecessary complexity.
           </h2>
@@ -126,7 +121,6 @@ function Home() {
 
         <div className="mt-10 grid gap-10 border-t border-beige pt-10 md:grid-cols-2">
           <div>
-            <p className="font-mono text-xs text-charcoal/60">TRACK 01</p>
             <h3 className="mt-2 text-2xl font-bold text-forest">
               Custom Hooks
             </h3>
@@ -148,7 +142,6 @@ function Home() {
           </div>
 
           <div className="md:border-l md:border-beige md:pl-10">
-            <p className="font-mono text-xs text-charcoal/60">TRACK 02</p>
             <h3 className="mt-2 text-2xl font-bold text-forest">
               useReducer()
             </h3>
@@ -174,9 +167,7 @@ function Home() {
         <div className="mx-auto max-w-6xl px-6 py-16">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="font-mono text-xs font-semibold uppercase tracking-widest text-terracotta">
-                Hands-On Practice
-              </p>
+             
               <h2 className="mt-2 text-3xl font-bold text-forest">
                 Practical Project Previews
               </h2>
