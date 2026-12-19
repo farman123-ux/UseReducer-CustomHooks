@@ -152,9 +152,6 @@ function CustomHooks() {
   return (
     <div className="mx-auto max-w-6xl px-6 py-14">
       <header className="max-w-3xl border-b border-beige pb-10">
-        <p className="font-mono text-xs font-semibold uppercase tracking-widest text-terracotta">
-          Track 01 · Learning Guide
-        </p>
         <h1 className="mt-3 text-4xl font-bold text-forest md:text-5xl">
           Custom Hooks
         </h1>
@@ -169,7 +166,6 @@ function CustomHooks() {
       {/* Topic 1 */}
       <section className="grid gap-8 border-b border-beige py-12 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <p className="font-mono text-xs text-terracotta">01</p>
           <h2 className="mt-1 text-2xl font-bold text-forest">
             What are Custom Hooks?
           </h2>
@@ -191,15 +187,10 @@ function CustomHooks() {
             title="A simple Custom Hook example"
             code={whatIsCode}
           />
-          <p className="mt-3 text-xs text-charcoal/75">
-            <strong>Important code:</strong> The function returns{' '}
-            <code className="font-mono">width</code> (a number), not HTML. Any
-            component can read the live screen width in one line.
-          </p>
         </div>
       </section>
 
-      {/* Topic 2 */}
+     
       <section className="border-b border-beige py-12">
         <p className="font-mono text-xs text-terracotta">02</p>
         <h2 className="mt-1 text-2xl font-bold text-forest">

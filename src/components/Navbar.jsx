@@ -3,11 +3,12 @@ import { Link, NavLink } from 'react-router-dom'
 
 const navLinks = [
   { to: '/', label: 'Home' },
+  { to: '/about', label: 'About' },
   { to: '/custom-hooks', label: 'Custom Hooks' },
   { to: '/use-reducer', label: 'UseReducer' },
   { to: '/comparison', label: 'Comparison' },
   { to: '/projects', label: 'Projects' },
-  { to: '/about', label: 'About' },
+ 
 ]
 
 function Navbar() {

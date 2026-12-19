@@ -13,9 +13,6 @@ function About() {
   return (
     <div className="mx-auto max-w-5xl px-6 py-14">
       <header className="border-b border-beige pb-10">
-        <p className="font-mono text-xs font-semibold uppercase tracking-widest text-terracotta">
-          About This Lab
-        </p>
         <h1 className="mt-3 text-4xl font-bold text-forest md:text-5xl">
           Built for beginners who learn by doing.
         </h1>
@@ -28,7 +25,6 @@ function About() {
 
       <section className="grid gap-10 border-b border-beige py-12 md:grid-cols-2">
         <div>
-          <p className="font-mono text-xs text-charcoal/60">01 · REUSABILITY</p>
           <h2 className="mt-2 text-2xl font-bold text-forest">
             Why Custom Hooks are useful
           </h2>
@@ -46,7 +42,6 @@ function About() {
         </div>
 
         <div className="md:border-l md:border-beige md:pl-10">
-          <p className="font-mono text-xs text-charcoal/60">02 · PREDICTABILITY</p>
           <h2 className="mt-2 text-2xl font-bold text-forest">
             Why useReducer is useful
           </h2>
