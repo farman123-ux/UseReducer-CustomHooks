@@ -12,9 +12,7 @@ function UsersDirectory({ url, onResetUrl }) {
     <div className="border-t-2 border-forest pt-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <p className="font-mono text-xs uppercase tracking-wider text-terracotta">
-            Component 1 · UsersDirectory
-          </p>
+         
           <h4 className="mt-1 font-serif text-xl font-bold text-forest">
             Team Directory
           </h4>
@@ -61,7 +59,7 @@ function UsersDirectory({ url, onResetUrl }) {
         </div>
       )}
 
-      {!loading && !error && users && (
+      {!loading && !error && Array.isArray(users) && (
         <div className="mt-5 overflow-x-auto border border-beige bg-cream">
           <table className="w-full text-left text-sm">
             <thead className="border-b border-beige bg-sand text-xs uppercase tracking-wider text-forest">
@@ -98,9 +96,6 @@ function RecentPostsPreview() {
     <div className="border-t-2 border-terracotta pt-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <p className="font-mono text-xs uppercase tracking-wider text-terracotta">
-            Component 2 · RecentPostsPreview (Reuses Same Hook)
-          </p>
           <h4 className="mt-1 font-serif text-xl font-bold text-forest">
             Latest Posts
           </h4>
@@ -131,7 +126,7 @@ function RecentPostsPreview() {
         </div>
       )}
 
-      {!loading && !error && posts && (
+      {!loading && !error && Array.isArray(posts) && (
         <ul className="mt-5 divide-y divide-beige border border-beige bg-cream">
           {posts.map((post) => (
             <li key={post.id} className="px-4 py-3">
