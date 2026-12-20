@@ -66,10 +66,7 @@ function UseReducer() {
   return (
     <div className="mx-auto max-w-6xl px-6 py-14">
       <header className="max-w-3xl border-b border-beige pb-10">
-        <p className="font-mono text-xs font-semibold uppercase tracking-widest text-terracotta">
-          Track 02 · Learning Guide
-        </p>
-        <h1 className="mt-3 text-4xl font-bold text-forest md:text-5xl">
+         <h1 className="mt-3 text-4xl font-bold text-forest md:text-5xl">
           useReducer()
         </h1>
         <p className="mt-4 text-base leading-relaxed text-charcoal/90">
@@ -82,7 +79,6 @@ function UseReducer() {
       {/* Topic 1 */}
       <section className="grid gap-8 border-b border-beige py-12 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <p className="font-mono text-xs text-terracotta">01</p>
           <h2 className="mt-1 text-2xl font-bold text-forest">
             What is useReducer()?
           </h2>
@@ -114,7 +110,6 @@ function UseReducer() {
 
       {/* Topic 2 */}
       <section className="border-b border-beige py-12">
-        <p className="font-mono text-xs text-terracotta">02</p>
         <h2 className="mt-1 text-2xl font-bold text-forest">
           Difference between useState() and useReducer()
         </h2>
@@ -136,7 +131,6 @@ function UseReducer() {
       {/* Topic 3 */}
       <section className="grid gap-8 border-b border-beige py-12 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <p className="font-mono text-xs text-terracotta">03</p>
           <h2 className="mt-1 text-2xl font-bold text-forest">
             The Reducer Function
           </h2>
@@ -175,7 +169,6 @@ function UseReducer() {
       {/* Topic 4 */}
       <section className="grid gap-8 border-b border-beige py-12 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <p className="font-mono text-xs text-terracotta">04</p>
           <h2 className="mt-1 text-2xl font-bold text-forest">
             How dispatch() Works
           </h2>
@@ -188,20 +181,12 @@ function UseReducer() {
         </div>
         <div className="lg:col-span-7">
           <CodeExample title="Calling dispatch()" code={dispatchCode} />
-          <p className="mt-3 text-xs text-charcoal/75">
-            <strong>Important:</strong> By convention, every action has a{' '}
-            <code className="font-mono">type</code> string in uppercase (like{' '}
-            <code className="font-mono">&apos;ADD_TO_CART&apos;</code>), plus any
-            extra data the reducer needs (like{' '}
-            <code className="font-mono">product</code> or{' '}
-            <code className="font-mono">id</code>).
-          </p>
+          
         </div>
       </section>
 
       {/* Topic 5 */}
       <section className="border-b border-beige py-12">
-        <p className="font-mono text-xs text-terracotta">05</p>
         <h2 className="mt-1 text-2xl font-bold text-forest">
           Actions and State (Step-by-Step Trace)
         </h2>
@@ -262,7 +247,6 @@ function UseReducer() {
 
       {/* Topic 6 */}
       <section className="border-b border-beige py-12">
-        <p className="font-mono text-xs text-terracotta">06</p>
         <h2 className="mt-1 mb-6 text-2xl font-bold text-forest">
           Practical Counter Project
         </h2>
@@ -271,7 +255,6 @@ function UseReducer() {
 
       {/* Topic 7 */}
       <section className="pt-12">
-        <p className="font-mono text-xs text-terracotta">07</p>
         <h2 className="mt-1 mb-6 text-2xl font-bold text-forest">
           Shopping Cart using useReducer
         </h2>

@@ -21,7 +21,7 @@ function Counter() {
   return (
     <div className="border border-beige bg-sand/40 p-6 md:p-8">
       <div className="border-b border-beige pb-4">
-        <p className="text-xs font-semibold uppercase tracking-widest text-terracotta">
+        <p className="text-xs font-semibold uppercase tracking-widest text-cotta">
           Live Demo · Project 2
         </p>
         <h3 className="mt-1 font-serif text-2xl font-bold text-forest">

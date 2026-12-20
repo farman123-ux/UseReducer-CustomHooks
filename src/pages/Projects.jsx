@@ -19,9 +19,6 @@ function Projects() {
   return (
     <div className="mx-auto max-w-6xl px-6 py-14">
       <header className="max-w-3xl border-b border-beige pb-10">
-        <p className="font-mono text-xs font-semibold uppercase tracking-widest text-terracotta">
-          Hands-On Lab
-        </p>
         <h1 className="mt-3 text-4xl font-bold text-forest md:text-5xl">
           Practical Projects
         </h1>

@@ -36,8 +36,7 @@ function cartReducer(cart, action) {
       )
 
     case 'DECREASE_QUANTITY':
-      return cart
-        .map((item) =>
+      return cart.map((item) =>
           item.id === action.id
             ? { ...item, quantity: item.quantity - 1 }
             : item
@@ -63,7 +62,7 @@ function ShoppingCart() {
     <div className="border border-beige bg-sand/40 p-6 md:p-8">
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-beige pb-4">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-widest text-terracotta">
+          <p className="text-xs font-semibold uppercase tracking-widest text-cotta">
             Live Demo · Project 3
           </p>
           <h3 className="mt-1 font-serif text-2xl font-bold text-forest">
