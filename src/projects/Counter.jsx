@@ -44,19 +44,20 @@ function Counter() {
           </p>
 
           <div className="mt-7 flex flex-wrap justify-center gap-3">
-            <button
-              type="button"
-              onClick={() => dispatch({ type: 'DECREMENT' })}
-              className="cursor-pointer rounded-sm border border-forest px-5 py-2 text-sm font-medium text-forest transition-colors hover:bg-forest hover:text-cream"
-            >
-              Decrement
-            </button>
+           
             <button
               type="button"
               onClick={() => dispatch({ type: 'INCREMENT' })}
               className="cursor-pointer rounded-sm bg-forest px-5 py-2 text-sm font-medium text-cream transition-colors hover:bg-moss"
             >
               Increment
+            </button>
+             <button
+              type="button"
+              onClick={() => dispatch({ type: 'DECREMENT' })}
+              className="cursor-pointer rounded-sm border border-forest px-5 py-2 text-sm font-medium text-forest transition-colors hover:bg-forest hover:text-cream"
+            >
+              Decrement
             </button>
             <button
               type="button"
